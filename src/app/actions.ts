@@ -100,7 +100,7 @@ export async function submitBooking(_prev: BookingState, formData: FormData): Pr
   if (!supabase) {
     return {
       status: "fallback",
-      message: "Tap below to send your booking to us on WhatsApp. They will reply to confirm your slot.",
+      message: "Tap below to send your booking to us on WhatsApp. We will reply to confirm your slot.",
       whatsapp,
       summary,
     };
